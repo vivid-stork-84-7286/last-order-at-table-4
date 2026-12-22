@@ -1,6 +1,8 @@
 # Last Order at Table 4
 
-[![make.fun · best-escape-room-game-20261221-1600](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github)
+[![make.fun · best-escape-room-game-20261221-1600](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/vivid-stork-84-7286/last-order-at-table-4/rank.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/vivid-stork-84-7286/last-order-at-table-4/reward.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
 
 A one-room escape game: you are locked inside a late-night charcoal barbecue
 shop at 2 a.m., and the steel door carries three locks — a brass padlock, a
