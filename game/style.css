@@ -1,0 +1,39 @@
+/* Last Order at Table 4 — page shell. The room itself is drawn on the canvas. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  min-height: 100%;
+  background: #07090c radial-gradient(1200px 700px at 50% 38%, #16202a 0%, #07090c 68%);
+  color: #e8ddc9;
+  font-family: Georgia, "Times New Roman", serif;
+}
+#stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 18px;
+}
+#room {
+  width: min(1280px, 96vw);
+  aspect-ratio: 16 / 9;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(255, 190, 110, 0.14), 0 0 70px rgba(255, 110, 40, 0.10);
+  cursor: pointer;
+  background: #0d141b;
+}
+/* Screenshot staging (?shot=…): the canvas fills the frame exactly. */
+body.shot #stage { padding: 0; gap: 0; }
+body.shot #room { width: 1280px; border-radius: 0; box-shadow: none; }
+body.shot #fallback { display: none; }
+#fallback {
+  max-width: 900px;
+  margin: 0;
+  text-align: center;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  color: #9db4b8;
+}
